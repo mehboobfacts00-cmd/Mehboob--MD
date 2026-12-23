@@ -1,5 +1,5 @@
 {
-  "name": "zoxerminibot",
+  "name": "mehboob-md-bot",
   "version": "1.0.0",
   "description": "Ultra-Fast Lightweight Mini WhatsApp Bot",
   "main": "main.js",
@@ -11,7 +11,7 @@
     "baileys",
     "mini-bot"
   ],
-  "author": "Sarukh Zoxer",
+  "author": "Mehboob - MD",
   "license": "ISC",
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "^1.1.0",

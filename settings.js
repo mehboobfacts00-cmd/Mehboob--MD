@@ -1,10 +1,10 @@
 const settings = {
-  packname: process.env.BOT_PACKNAME || 'ZOXER MINI BOT',
-  author: process.env.BOT_AUTHOR || 'ZOXER TEAM',
-  botName: process.env.BOT_NAME || "〔 𝗭𝗢𝗫𝗘𝗥  𝗠𝗜𝗡𝗜  𝗕𝗢𝗧 〕",
-  botOwner: process.env.BOT_OWNER || 'ZOXER TEAM',
-  ownerNumber: process.env.OWNER_NUMBER || '923232391033', // Pakistan number format without + symbol
-  ownerNumbers: (process.env.OWNER_NUMBERS || '923232391033,923292823218,923252025304,224627425825').split(','),
+  packname: process.env.BOT_PACKNAME || 'MEHBOOB - MD BOT',
+  author: process.env.BOT_AUTHOR || '𝗠𝗲𝗵𝗯𝗼𝗼𝗯 - 𝗠𝗗',
+  botName: process.env.BOT_NAME || "〔 𝗠𝗲𝗵𝗯𝗼𝗼𝗯 - 𝗠𝗗 〕",
+  botOwner: process.env.BOT_OWNER || '𝗠𝗲𝗵𝗯𝗼𝗼𝗯 - 𝗠𝗗',
+  ownerNumber: process.env.OWNER_NUMBER || '923258454792', // Pakistan number format without + symbol
+  ownerNumbers: (process.env.OWNER_NUMBERS || '923258454792').split(','),
   commandMode: process.env.BOT_MODE || "public",
   description: "Ultra-Fast Lightweight Mini WhatsApp Bot",
   version: "1.0.0",
